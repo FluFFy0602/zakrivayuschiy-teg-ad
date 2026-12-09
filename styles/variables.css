@@ -31,10 +31,24 @@
       var(--color-gradient-end) 100%
     );
 
-  --header-padding-block: clamp(122px, 119.18px + 0.751vw, 130px);
+  --header-padding-block: clamp(120px, 117.18px + 0.751vw, 128px);
   --logo-font-size: clamp(49px, 43.37px + 1.502vw, 65px);
   --subtitle-font-size: clamp(14px, 10.83px + 0.845vw, 23px);
   --block-inline-size: clamp(320px, 100%, 700px);
+}
 
-  --like-transition-duration: 0.3s;
+/* like icon states */
+
+.like-icon {
+  --contour-color: var(--color-black);
+  --animation-fill-color: var(--color-black);
+}
+
+.card__icon-button:active .like-icon {
+  --animation-fill-color: var(--color-accent);
+}
+
+.like-icon.is-liked {
+  --contour-color: var(--color-accent);
+  --animation-fill-color: var(--color-accent);
 }
