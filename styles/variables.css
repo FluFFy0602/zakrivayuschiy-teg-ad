@@ -1,1 +1,40 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  --font-family-main: "Inter", Arial, sans-serif;
+  --font-family-accent: "Press Start 2P", monospace;
+  --font-weight-main: 400;
+  --font-weight-title: 785;
+
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-accent: #ff0000;
+  --color-backdrop: rgb(0 0 0 / 0.75);
+  --color-stripe: #d3d3d3;
+  --color-gradient-start: #e7e7e7;
+  --color-gradient-end: #1a1a1a;
+
+  --page-background:
+    repeating-linear-gradient(
+      to right,
+      var(--color-stripe) 0 2px,
+      transparent calc(2px + 0.01%) 4px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      var(--color-stripe) 0 2px,
+      transparent calc(2px + 0.01%) 4px
+    ),
+    linear-gradient(
+      to bottom,
+      var(--color-gradient-start) 0%,
+      var(--color-gradient-end) 100%
+    );
+
+  --header-padding-block: clamp(122px, 119.18px + 0.751vw, 130px);
+  --logo-font-size: clamp(49px, 43.37px + 1.502vw, 65px);
+  --subtitle-font-size: clamp(14px, 10.83px + 0.845vw, 23px);
+  --block-inline-size: clamp(320px, 100%, 700px);
+
+  --like-transition-duration: 0.3s;
+}
